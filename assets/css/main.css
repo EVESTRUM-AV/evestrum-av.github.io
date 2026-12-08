@@ -199,7 +199,8 @@ p:last-child{margin-bottom:0}
 .nav-links a:hover{color:var(--fg)}
 .nav-links a:hover::after{right:0}
 
-@media(max-width:720px){
+/* tablets and small laptops: keep only the main nav items so nothing overflows */
+@media(max-width:1150px){
   .nav-links a[data-opt]{display:none}
 }
 /* phones: keep the mark, drop the wordmark so every nav link fits */
