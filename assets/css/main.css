@@ -1194,3 +1194,10 @@ details.fold[open] .fold-pic{display:none}
 .legal-en{font-size:12px;color:var(--fg-faint);margin-top:2.4em}
 .foot-legal a{border-bottom:1px solid var(--line);padding-bottom:1px;transition:color .2s,border-color .2s}
 .foot-legal a:hover{color:var(--fg);border-color:var(--fg)}
+
+/* German page */
+.de-page{max-width:76ch}
+.de-page .de-lead{font-size:clamp(19px,2.1vw,27px);line-height:1.34;letter-spacing:-.022em;color:var(--fg);margin-bottom:1em}
+.de-page .about-stats{margin:30px 0 10px}
+.de-page .caps,.de-page .facts{margin-top:8px}
+.de-page .facts a{border:0}
