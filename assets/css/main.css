@@ -1201,3 +1201,32 @@ details.fold[open] .fold-pic{display:none}
 .de-page .about-stats{margin:30px 0 10px}
 .de-page .caps,.de-page .facts{margin-top:8px}
 .de-page .facts a{border:0}
+
+/* Services / Leistungen */
+.svc{max-width:1100px}
+.svc-item{display:grid;grid-template-columns:48px 1fr;gap:18px;padding:30px 0;border-top:var(--rule) solid var(--line)}
+.svc-n{color:var(--fg-faint);font-size:12px;padding-top:8px}
+.svc-item h2{font-size:clamp(22px,2.6vw,34px);letter-spacing:-.03em;font-weight:450;margin-bottom:.4em}
+.svc-item p{color:var(--fg-dim);max-width:60ch;margin-bottom:12px}
+.svc-item ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.svc-item li{color:var(--fg);font-size:15px;padding-left:18px;position:relative}
+.svc-item li::before{content:"—";position:absolute;left:0;color:var(--fg-faint)}
+.svc-cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);padding:40px 0;border-top:var(--rule) solid var(--line)}
+@media(max-width:760px){.svc-cols{grid-template-columns:1fr}}
+.svc h3.mono{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--fg-faint);font-weight:400;margin-bottom:14px}
+.svc-cols p{color:var(--fg-dim)}
+.svc-refs{list-style:none;padding:0;margin:0}
+.svc-refs li{padding:8px 0;border-bottom:var(--rule) solid var(--line)}
+.svc-refs a{color:var(--fg)}
+.svc-refs span{color:var(--fg-dim);font-size:14px}
+.svc-how{padding:40px 0;border-top:var(--rule) solid var(--line)}
+.svc-how ol{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+@media(max-width:900px){.svc-how ol{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.svc-how ol{grid-template-columns:1fr}}
+.svc-how li{color:var(--fg-dim);font-size:15px}
+.svc-how li b{display:block;color:var(--fg);font-weight:450;margin-bottom:4px}
+.svc-cta{padding:48px 0 10px;border-top:var(--rule) solid var(--line)}
+.svc-cta h2{font-size:clamp(28px,4vw,56px);letter-spacing:-.04em;font-weight:450;margin-bottom:.3em}
+.svc-cta p{color:var(--fg-dim);margin-bottom:18px}
+.svc-btn{display:inline-block;border:1px solid var(--fg);padding:14px 22px;color:var(--fg);font-family:var(--mono);font-size:13px;letter-spacing:.1em;text-transform:uppercase;transition:background .2s,color .2s}
+.svc-btn:hover{background:var(--fg);color:var(--bg)}
