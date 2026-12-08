@@ -1184,3 +1184,13 @@ details.fold[open] .fold-pic{display:none}
   .contact-grid .contact-photo{grid-column:1;grid-row:1 / span 2;margin-top:0;align-self:start}
 }
 
+
+/* Impressum / Datenschutz */
+.legal{max-width:68ch;color:var(--fg-dim);font-size:16px;line-height:1.65}
+.legal h2{font-size:clamp(19px,2vw,24px);letter-spacing:-.02em;color:var(--fg);margin:2.1em 0 .6em;font-weight:450}
+.legal h2:first-child{margin-top:0}
+.legal p{margin-bottom:1em}
+.legal a{color:var(--fg);border-bottom:1px solid var(--line-strong)}
+.legal-en{font-size:12px;color:var(--fg-faint);margin-top:2.4em}
+.foot-legal a{border-bottom:1px solid var(--line);padding-bottom:1px;transition:color .2s,border-color .2s}
+.foot-legal a:hover{color:var(--fg);border-color:var(--fg)}
